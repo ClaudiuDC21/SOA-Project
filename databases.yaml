@@ -1,0 +1,13 @@
+services:
+  authDb:
+    image: postgres
+    environment:
+      POSTGRES_USER: claudiu
+      POSTGRES_PASSWORD: soa
+      POSTGRES_DB: soa
+    ports:
+      - "5433:5432"
+    volumes:
+      - ./data:/var/lib
+    networks:
+      - soa

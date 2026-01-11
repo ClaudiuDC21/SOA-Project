@@ -1,0 +1,26 @@
+# Java Build
+target/
+build/
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Docker volumes (sa nu urci baza de date pe net)
+postgres_data/
+kafka_data/
+zookeeper_data/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log

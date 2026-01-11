@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <compositeConfiguration>
+          <compositeBuild compositeDefinitionSource="SCRIPT">
+            <builds>
+              <build path="$PROJECT_DIR$/commons" name="commons">
+                <projects>
+                  <project path="$PROJECT_DIR$/commons" />
+                </projects>
+              </build>
+            </builds>
+          </compositeBuild>
+        </compositeConfiguration>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/cars" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/cars" />
+            <option value="$PROJECT_DIR$/commons" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <compositeConfiguration>
+          <compositeBuild compositeDefinitionSource="SCRIPT">
+            <builds>
+              <build path="$PROJECT_DIR$/commons" name="commons">
+                <projects>
+                  <project path="$PROJECT_DIR$/commons" />
+                </projects>
+              </build>
+            </builds>
+          </compositeBuild>
+        </compositeConfiguration>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/host" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/commons" />
+            <option value="$PROJECT_DIR$/host" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <compositeConfiguration>
+          <compositeBuild compositeDefinitionSource="SCRIPT">
+            <builds>
+              <build path="$PROJECT_DIR$/commons" name="commons">
+                <projects>
+                  <project path="$PROJECT_DIR$/commons" />
+                </projects>
+              </build>
+            </builds>
+          </compositeBuild>
+        </compositeConfiguration>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/users" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/commons" />
+            <option value="$PROJECT_DIR$/users" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>
